@@ -7,7 +7,7 @@ from telegram.ext import (
 import base64, codecs, hashlib
 
 import os
-TOKEN = os.environ.get("8307381140:AAGlqljkz3ymsL1_R-vzoITb0pq_J_YNOvA")
+TOKEN = os.environ.get("7783738470:AAFlRV5Und1M_sNCuCf_JSMk0YL2pdzrg7A")
 
 # TOKEN = "8307381140:AAGlqljkz3ymsL1_R-vzoITb0pq_J_YNOvA"
 
@@ -118,3 +118,4 @@ app.add_handler(CommandHandler("ctf", ctf))
 
 print("✅ CTF Helper Bot is running...")
 app.run_polling()
+
